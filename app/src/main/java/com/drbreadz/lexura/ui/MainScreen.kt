@@ -123,7 +123,7 @@ private fun ProfileScreen(vm: AppViewModel) {
                     Text("Efek suara & pengucapan", color = GrayDark, fontSize = 13.sp)
                 }
                 Switch(
-                    checked = vm.sound.enabled, onCheckedChange = { vm.sound.setEnabled(it) },
+                    checked = vm.sound.enabled, onCheckedChange = { vm.sound.turn(it) },
                     colors = SwitchDefaults.colors(checkedTrackColor = Green)
                 )
             }

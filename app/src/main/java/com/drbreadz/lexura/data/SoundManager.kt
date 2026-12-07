@@ -37,7 +37,7 @@ class SoundManager(ctx: Context, private val prefs: SharedPreferences) {
         if (enabled) pool.play(ids.getValue(sfx), 1f, 1f, 1, 0, 1f)
     }
 
-    fun setEnabled(on: Boolean) {
+    fun turn(on: Boolean) {
         enabled = on
         prefs.edit().putBoolean("sound", on).apply()
         if (on) play(Sfx.TAP)
