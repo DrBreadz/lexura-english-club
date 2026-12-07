@@ -11,11 +11,11 @@ val localProps = Properties().apply {
 }
 
 android {
-    namespace = "com.englishlearningclub.app"
+    namespace = "com.drbreadz.lexura"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.englishlearningclub.app"
+        applicationId = "com.drbreadz.lexura"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

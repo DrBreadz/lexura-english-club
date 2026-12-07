@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.ELC" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Theme.Lexura" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:statusBarColor">#FFFFFF</item>
         <item name="android:windowLightStatusBar">true</item>
     </style>
